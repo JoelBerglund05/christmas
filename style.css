@@ -11,7 +11,6 @@ html {
 body{
     overflow: hidden;
     height: 100dvh;
-    width: 100dvw;
     justify-content: center;
     align-items: center;
     display: grid;
